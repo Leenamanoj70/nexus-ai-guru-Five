@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.env.local
+data/materials.json
+public/materials/*
+!public/materials/README.md
